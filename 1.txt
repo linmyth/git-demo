@@ -1,1 +1,5 @@
 i am 1.txt
+
+name = zhangsan
+age = 17
+sex = girl
